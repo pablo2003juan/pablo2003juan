@@ -1,8 +1,8 @@
-# 👨‍💻 Juan Pablo Ríos 
+# 👨‍💻 Juan Pablo Ríos Zapata
 
 ### Junior Software Developer | Backend Developer
 
-Desarrollador de software con experiencia en desarrollo de aplicaciones utilizando **C# y .NET**, implementación de arquitectura **MVC**, integración y gestión de bases de datos relacionales.
+Desarrollador de software con experiencia en desarrollo de aplicaciones utilizando **C# y .NET**, implementación de arquitectura **MVC** e integración con bases de datos relacionales.
 
 Tengo conocimientos en programación orientada a objetos, desarrollo de operaciones CRUD, optimización de consultas SQL y automatización de procesos con UiPath.
 
@@ -44,67 +44,4 @@ Me interesa construir soluciones eficientes, escribir código limpio y continuar
 ## 📚 Technical Knowledge
 
 - **Backend Development:** C#, .NET, Python, Java y PHP.
-- **Architecture:** Modelo Vista Controlador (MVC).
-- **Programming:** Programación orientada a objetos (POO), clases, métodos, excepciones y validaciones.
-- **Database Management:** SQL Server, MySQL, consultas dinámicas, procedimientos almacenados, vistas y triggers.
-- **Database Operations:** CRUD (Create, Read, Update, Delete).
-- **Automation:** UiPath, RPA, automatización web, Excel y DataTables.
-- **Version Control:** Git, GitHub, branches, commits, merge y clonación de repositorios.
-
----
-
-## 🚀 Featured Projects
-
-### 💻 Desktop Application | C# & .NET
-
-- Desarrollo de aplicación utilizando Windows Forms.
-- Implementación de arquitectura MVC.
-- Integración con SQL Server mediante DataSource.
-- Operaciones CRUD.
-- Validaciones y manejo de excepciones.
-
-### 🤖 Process Automation | UiPath
-
-- Automatización de procesos mediante UiPath Studio.
-- Manejo de variables y estructuras de control.
-- Automatización de Excel y DataTables.
-- Gestión de archivos y correos electrónicos.
-- Fundamentos de RPA y Orchestrator.
-
----
-
-## 📜 Certifications & Continuous Learning
-
-- Fundamentos de Python.
-- Pensamiento computacional con Python.
-- Java: Programación orientada a objetos.
-- Java: Consumo de API.
-- Java: Listas y colecciones de datos.
-- Git y GitHub.
-- HTML y CSS.
-- C# avanzado.
-- SQL Server: Procedimientos almacenados, vistas y funciones.
-- PHP y MVC.
-- Prompt Engineering.
-
----
-
-## 📊 GitHub Analytics
-
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=TU_USUARIO&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github)
-
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=TU_USUARIO&layout=compact&theme=tokyonight&hide_border=true)
-
----
-
-## 📫 Contact
-
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](linkedin.com/in/juan-pablo-rios-zapata)
-
-[![Email](https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:TU_CORREO)
-
----
-
-<p align="center">
-  <i>"Transformando ideas en soluciones a través del código."</i>
-</p>
+- **Architecture:** Modelo Vista Controlador
